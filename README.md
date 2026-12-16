@@ -8,13 +8,15 @@
 ### clash订阅链接（clash meta内核系客户端使用）
 
 ```
-https://chg26.makou.cc.cd/
+
+lsgo.mcwe.kz.ci
 ```
 
 ### singbox订阅链接 用1.13或者1.14内核（windows平台图形客户端近期发布,可以先用预发布，移动端均有图形化界面客户端)
 
 ```
-https://chg26.makou.cc.cd/sb
+
+lsgo.mcwe.kz.ci/sb
 ```
 
 ### 通用base64链接 （<mark>此订阅链接已不在维护，推荐使用singbox或者clash订阅链接<mark>）
